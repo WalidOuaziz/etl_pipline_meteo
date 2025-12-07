@@ -1,0 +1,113 @@
+# requirements.txt
+# Dépendances Python pour le pipeline ETL météo
+
+# ----------------------------------------
+# API et requêtes HTTP
+# ----------------------------------------
+requests
+openmeteo-requests
+requests-cache
+retry-requests
+
+# ----------------------------------------
+# Manipulation de données
+# ----------------------------------------
+pandas
+numpy
+
+# ----------------------------------------
+# Base de données
+# ----------------------------------------
+psycopg2-binary
+SQLAlchemy
+pg8000
+asyncpg
+
+# ----------------------------------------
+# API REST (FastAPI)
+# ----------------------------------------
+fastapi
+uvicorn[standard]
+pydantic
+
+# ----------------------------------------
+# Configuration
+# ----------------------------------------
+python-dotenv
+PyYAML
+toml
+
+# ----------------------------------------
+# Logging et monitoring
+# ----------------------------------------
+python-json-logger
+structlog
+
+# ----------------------------------------
+# Tests
+# ----------------------------------------
+pytest
+pytest-cov
+pytest-asyncio
+pytest-postgresql
+pytest-mock
+
+# ----------------------------------------
+# Utilitaires
+# ----------------------------------------
+python-dateutil
+pytz
+tzlocal
+click
+
+# ----------------------------------------
+# Visualisation (optionnel)
+# ----------------------------------------
+matplotlib
+seaborn
+plotly
+
+# ----------------------------------------
+# Développement
+# ----------------------------------------
+black
+flake8
+isort
+mypy
+pre-commit
+ipython
+jupyter
+
+# ----------------------------------------
+# Validation de données
+# ----------------------------------------
+marshmallow
+cerberus
+pandera
+
+# ----------------------------------------
+# Serialisation
+# ----------------------------------------
+orjson
+msgpack
+ujson
+
+# ----------------------------------------
+# Tâches asynchrones (optionnel)
+# ----------------------------------------
+celery
+redis
+flower
+
+# ----------------------------------------
+# Monitoring (optionnel)
+# ----------------------------------------
+prometheus-client==0.23.1
+grafana-dashboards
+
+# ----------------------------------------
+# Déploiement (optionnel)
+# ----------------------------------------
+gunicorn
+docker
+kubernetes
